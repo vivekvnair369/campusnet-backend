@@ -1,0 +1,18 @@
+package com.campusnet.enums;
+
+public enum EventStatus {
+    DRAFT,
+    SUBMITTED,
+    PENDING_DOCUMENT_VERIFICATION,
+    PENDING_ADMIN_APPROVAL,
+    CHANGES_REQUESTED,
+    APPROVED,
+    REJECTED,
+    PUBLISHED,
+    REGISTRATION_OPEN,
+    REGISTRATION_CLOSED,
+    LIVE,
+    COMPLETED,
+    ARCHIVED,
+    REVIEW
+}
